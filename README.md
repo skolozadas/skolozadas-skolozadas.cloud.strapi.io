@@ -1,0 +1,1 @@
+# skolozadas.cloud.strapi.io
